@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Strategic Overview - Industrial 4.0</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary": "#3a3000",
+                        "surface-container-high": "#23293c",
+                        "on-surface": "#dce1fb",
+                        "secondary-fixed-dim": "#4edea3",
+                        "primary-fixed": "#ffe16d",
+                        "error": "#ffb4ab",
+                        "surface-tint": "#e9c400",
+                        "primary": "#fff6df",
+                        "on-tertiary-container": "#005bc4",
+                        "primary-fixed-dim": "#e9c400",
+                        "inverse-on-surface": "#2a3043",
+                        "tertiary-container": "#cbdaff",
+                        "on-error": "#690005",
+                        "tertiary-fixed": "#d8e2ff",
+                        "on-tertiary-fixed-variant": "#004395",
+                        "outline": "#999077",
+                        "inverse-primary": "#705d00",
+                        "secondary-fixed": "#6ffbbe",
+                        "background": "#0c1324",
+                        "on-surface-variant": "#d0c6ab",
+                        "surface-container-highest": "#2e3447",
+                        "on-secondary-fixed": "#002113",
+                        "secondary": "#4edea3",
+                        "surface-bright": "#33394c",
+                        "on-primary-fixed": "#221b00",
+                        "outline-variant": "#4d4732",
+                        "tertiary-fixed-dim": "#adc6ff",
+                        "surface-dim": "#0c1324",
+                        "error-container": "#93000a",
+                        "secondary-container": "#00a572",
+                        "on-secondary-fixed-variant": "#005236",
+                        "surface-variant": "#2e3447",
+                        "on-background": "#dce1fb",
+                        "surface-container": "#191f31",
+                        "on-error-container": "#ffdad6",
+                        "tertiary": "#f5f6ff",
+                        "on-secondary": "#003824",
+                        "on-secondary-container": "#00311f",
+                        "inverse-surface": "#dce1fb",
+                        "on-primary-container": "#705e00",
+                        "on-tertiary-fixed": "#001a42",
+                        "surface-container-low": "#151b2d",
+                        "primary-container": "#ffd700",
+                        "surface": "#0c1324",
+                        "surface-container-lowest": "#070d1f",
+                        "on-tertiary": "#002e6a",
+                        "on-primary-fixed-variant": "#544600"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-md": "16px",
+                        "stack-lg": "32px",
+                        "margin": "40px",
+                        "container-max": "1440px",
+                        "unit": "8px",
+                        "gutter": "24px",
+                        "stack-sm": "8px"
+                    },
+                    "fontFamily": {
+                        "display-xl": ["Plus Jakarta Sans"],
+                        "data-mono": ["Plus Jakarta Sans"],
+                        "label-caps": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "display-xl": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "data-mono": ["14px", { "lineHeight": "1.4", "fontWeight": "500" }],
+                        "label-caps": ["12px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-panel {
+            background: linear-gradient(180deg, rgba(35, 41, 60, 0.4) 0%, rgba(21, 27, 45, 0.6) 100%);
+            backdrop-filter: blur(12px);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            border-left: 1px solid rgba(255, 255, 255, 0.05);
+            border-right: 1px solid rgba(0, 0, 0, 0.2);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.3);
+        }
+        .glow-gold { box-shadow: 0 0 24px rgba(255, 215, 0, 0.05); }
+        .glow-emerald { box-shadow: 0 0 24px rgba(78, 222, 163, 0.05); }
+        .glow-error { box-shadow: 0 0 24px rgba(255, 180, 171, 0.05); }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md text-body-md min-h-screen overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container">
+    <nav class="bg-slate-900 font-inter text-xs font-bold uppercase tracking-widest fixed left-0 top-0 h-screen w-72 border-r border-slate-800 shadow-[4px_0_24px_rgba(0,0,0,0.5)] flex flex-col h-full py-6 z-40">
+        <div class="px-6 mb-8">
+            <h1 class="text-lg font-bold text-slate-100 font-headline-md text-headline-md">FACTORY COMMAND</h1>
+            <p class="text-slate-500 mt-1 font-label-caps text-label-caps tracking-wider">Precision Manufacturing</p>
+        </div>
+        <ul class="flex-1 space-y-2 mt-4">
+            <li>
+                <a class="bg-slate-800/50 text-amber-400 border-l-4 border-amber-400 flex items-center gap-3 px-6 py-4 hover:bg-slate-800 hover:text-emerald-300 transition-all duration-200 ease-out group" 
+                   href="index.html">
+                    <span class="material-symbols-outlined text-amber-400 group-hover:text-emerald-300 transition-colors" style="font-variation-settings: 'FILL' 1;">insights</span>
+                    <span class="font-label-caps text-label-caps">Strategic Overview</span>
+                </a>
+            </li>
+            <li>
+                <a class="text-slate-500 flex items-center gap-3 px-6 py-4 border-l-4 border-transparent hover:bg-slate-800 hover:text-emerald-300 transition-all duration-200 ease-out group" 
+                   href="sipoc.html">
+                    <span class="material-symbols-outlined group-hover:text-emerald-300 transition-colors">account_tree</span>
+                    <span class="font-label-caps text-label-caps">SIPOC Map</span>
+                </a>
+            </li>
+            <li>
+                <a class="text-slate-500 flex items-center gap-3 px-6 py-4 border-l-4 border-transparent hover:bg-slate-800 hover:text-emerald-300 transition-all duration-200 ease-out group" 
+                   href="analysis.html">
+                    <span class="material-symbols-outlined group-hover:text-emerald-300 transition-colors">biotech</span>
+                    <span class="font-label-caps text-label-caps">Root Cause</span>
+                </a>
+            </li>
+            <li>
+                <a class="text-slate-500 flex items-center gap-3 px-6 py-4 border-l-4 border-transparent hover:bg-slate-800 hover:text-emerald-300 transition-all duration-200 ease-out group" 
+                   href="benchmarking.html">
+                    <span class="material-symbols-outlined group-hover:text-emerald-300 transition-colors">query_stats</span>
+                    <span class="font-label-caps text-label-caps">Benchmarking</span>
+                </a>
+            </li>
+            <li>
+                <a class="text-slate-500 flex items-center gap-3 px-6 py-4 border-l-4 border-transparent hover:bg-slate-800 hover:text-emerald-300 transition-all duration-200 ease-out group" 
+                   href="future.html">
+                    <span class="material-symbols-outlined group-hover:text-emerald-300 transition-colors">rocket_launch</span>
+                    <span class="font-label-caps text-label-caps">Future Vision</span>
+                </a>
+            </li>
+        </ul>
+        <div class="mt-auto px-6 pt-6 border-t border-slate-800/50">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-surface-container-highest border border-outline-variant overflow-hidden">
+                    <img alt="Executive User" class="w-full h-full object-cover" data-alt="executive portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfoZ4eT3WO05vIB6V0W1dR__aV_PuTsBg4F1P9gbbgablYBxnTUROLS4iSH0hDo5-BvHAnYaGf2vKlM6fg8ccGWWtxGcNbBMiWpcXs2c14NRS9_XVWVwUvM3wlMY_AMqB2bgFdmXhniqL5CQp4by3UqdR3YWAXlLuU0iMNwZjnF7HNTiKNWZ_1yLez3wS-0B4JpNxjBWTpLkhwWlmufdAbAUNKX064hvXoSWC2BAimNLQZ5ZFPQ1fz0_A8uqmnZMQ_JUFhYsHTg6c"/>
+                </div>
+                <div>
+                    <p class="font-data-mono text-data-mono text-on-surface">Admin User</p>
+                    <p class="font-label-caps text-label-caps text-outline">Executive Profile</p>
+                </div>
+            </div>
+        </div>
+    </nav>
+    
+    <main class="ml-72 min-h-screen p-margin flex flex-col gap-stack-lg max-w-container-max relative">
+        <header class="flex justify-between items-end mb-stack-md">
+            <div>
+                <h2 class="font-display-xl text-display-xl text-on-surface mb-unit">Strategic Overview</h2>
+                <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">Real-time telemetry and high-level directives for industrial facility optimization. Monitoring critical failure points and production targets.</p>
+            </div>
+            <div class="flex gap-unit">
+                <button class="bg-primary-container text-on-primary-container hover:bg-primary font-data-mono text-data-mono px-6 py-3 rounded flex items-center gap-2 transition-colors shadow-lg">
+                    <span class="material-symbols-outlined text-[18px]">download</span>
+                    Export Report
+                </button>
+            </div>
+        </header>
+
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-gutter" style="min-height: auto; padding-top: 0;">
+            <div class="glass-panel rounded-xl p-stack-md flex flex-col gap-stack-sm relative overflow-hidden group hover:-translate-y-1 transition-transform duration-300 glow-error">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-error/10 rounded-full blur-3xl -mr-10 -mt-10"></div>
+                <div class="flex justify-between items-start">
+                    <span class="font-label-caps text-label-caps text-error tracking-wider uppercase">Raw Material Waste</span>
+                    <span class="material-symbols-outlined text-error" style="font-variation-settings: 'FILL' 1;">warning</span>
+                </div>
+                <div class="mt-stack-sm flex items-baseline gap-2">
+                    <span class="font-display-xl text-display-xl text-error">8.0%</span>
+                    <span class="font-data-mono text-data-mono text-outline flex items-center"><span class="material-symbols-outlined text-[16px] text-error mr-1">trending_up</span> +1.2% this week</span>
+                </div>
+                <div class="w-full bg-surface-container-highest h-1 rounded-full mt-auto">
+                    <div class="bg-error h-1 rounded-full" style="width: 80%"></div>
+                </div>
+                <p class="font-data-mono text-[12px] text-on-surface-variant mt-2">Critical threshold exceeded.</p>
+            </div>
+            <div class="glass-panel rounded-xl p-stack-md flex flex-col gap-stack-sm relative overflow-hidden group hover:-translate-y-1 transition-transform duration-300 glow-error">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-error/5 rounded-full blur-3xl -mr-10 -mt-10"></div>
+                <div class="flex justify-between items-start">
+                    <span class="font-label-caps text-label-caps text-error tracking-wider uppercase">Machine Downtime</span>
+                    <span class="material-symbols-outlined text-error" style="font-variation-settings: 'FILL' 1;">build_circle</span>
+                </div>
+                <div class="mt-stack-sm flex items-baseline gap-2">
+                    <span class="font-display-xl text-display-xl text-error">14h</span>
+                    <span class="font-data-mono text-data-mono text-outline">/ week</span>
+                </div>
+                <div class="w-full bg-surface-container-highest h-1 rounded-full mt-auto">
+                    <div class="bg-error/80 h-1 rounded-full" style="width: 65%"></div>
+                </div>
+                <p class="font-data-mono text-[12px] text-on-surface-variant mt-2">Line B primary contributor.</p>
+            </div>
+            <div class="glass-panel rounded-xl p-stack-md flex flex-col gap-stack-sm relative overflow-hidden group hover:-translate-y-1 transition-transform duration-300 glow-gold">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-primary-container/10 rounded-full blur-3xl -mr-10 -mt-10"></div>
+                <div class="flex justify-between items-start">
+                    <span class="font-label-caps text-label-caps text-primary-container tracking-wider uppercase">Production Target</span>
+                    <span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">flag</span>
+                </div>
+                <div class="mt-stack-sm flex items-baseline gap-2">
+                    <span class="font-display-xl text-display-xl text-primary-container">1,000</span>
+                    <span class="font-data-mono text-data-mono text-outline">units / day</span>
+                </div>
+                <div class="w-full bg-surface-container-highest h-1 rounded-full mt-auto">
+                    <div class="bg-secondary h-1 rounded-full relative" style="width: 82%">
+                        <div class="absolute right-0 top-1/2 -translate-y-1/2 w-2 h-2 bg-secondary rounded-full animate-pulse shadow-[0_0_8px_rgba(78,222,163,0.8)]"></div>
+                    </div>
+                </div>
+                <p class="font-data-mono text-[12px] text-secondary mt-2">Current run rate: 820 units/day</p>
+            </div>
+        </section>
+
+        <section class="grid grid-cols-1 lg:grid-cols-3 gap-gutter" style="min-height: auto; padding-top: 0;">
+            <div class="lg:col-span-2 glass-panel rounded-xl p-stack-lg flex flex-col relative">
+                <div class="flex items-center gap-3 mb-stack-md">
+                    <span class="material-symbols-outlined text-error text-[28px]">crisis_alert</span>
+                    <h3 class="font-headline-lg text-headline-lg text-on-surface">Efficiency Crisis</h3>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-stack-lg">
+                    <div>
+                        <p class="font-body-md text-body-md text-on-surface-variant mb-4">Systematic failures in Line B material handling are cascading into compounding downtime events. Current trajectory places quarterly targets at risk.</p>
+                        <div class="flex gap-4 mt-stack-md">
+                            <a href="analysis.html" class="px-4 py-2 border border-outline-variant hover:border-primary-container hover:bg-primary-container/10 text-primary-container font-data-mono text-data-mono rounded transition-all duration-200">
+                                View Root Cause Analysis
+                            </a>
+                        </div>
+                    </div>
+                    <div class="bg-surface-container-lowest/50 rounded border border-outline-variant/30 p-4 flex items-center justify-center relative overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent z-10 pointer-events-none"></div>
+                        <img alt="Data Viz" class="w-full h-full object-cover opacity-40 mix-blend-screen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHte1gEOeKau6-fh0yPu-kfNfvDL_rwWE8PAKYHg4n4cSOfBUyX6SurBwMlBP0fyjMrnuOPSlK_mizxaoC5bk_xdIEK4RtF1KU3TvKoI754TV4cuQ4WgdYp1hThQPkPSiDACuqptQThsZrVt7kMZK4ly4nQsUifeChlTv7wycpx9g_-43A7DkIa1eP1tfW8jl8vYLd2fo2Zl8USYGE9vsfAw8CXy5Xs-W2_XOk5Ao77vp0prtob-2T_vgXLddj6Nj1-xaW_o_Olbk"/>
+                        <div class="absolute z-20 text-center">
+                            <span class="font-display-xl text-display-xl text-error opacity-80 block">-12%</span>
+                            <span class="font-label-caps text-label-caps text-outline tracking-widest">Efficiency Drop (7d)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="glass-panel rounded-xl p-stack-lg flex flex-col border-t-2 border-t-primary-container">
+                <h3 class="font-headline-md text-headline-md text-primary-container mb-stack-md flex items-center gap-2">
+                    <span class="material-symbols-outlined">track_changes</span>
+                    Strategic Objectives
+                </h3>
+                <ul class="flex flex-col gap-4 flex-1">
+                    <li class="bg-surface-container/50 border border-outline-variant/50 p-4 rounded hover:bg-surface-container transition-colors flex items-start gap-4">
+                        <div class="bg-primary-container/20 p-2 rounded text-primary-container"><span class="material-symbols-outlined text-[20px]">recycling</span></div>
+                        <div>
+                            <h4 class="font-data-mono text-data-mono text-on-surface font-bold">Reduce Waste</h4>
+                            <p class="font-body-md text-[13px] text-on-surface-variant mt-1">Target < 3% via optical sorting AI.</p>
+                        </div>
+                    </li>
+                    <li class="bg-surface-container/50 border border-outline-variant/50 p-4 rounded hover:bg-surface-container transition-colors flex items-start gap-4">
+                        <div class="bg-secondary/20 p-2 rounded text-secondary"><span class="material-symbols-outlined text-[20px]">update_disabled</span></div>
+                        <div>
+                            <h4 class="font-data-mono text-data-mono text-on-surface font-bold">Eliminate Downtime</h4>
+                            <p class="font-body-md text-[13px] text-on-surface-variant mt-1">Predictive maintenance schedule.</p>
+                        </div>
+                    </li>
+                    <li class="bg-surface-container/50 border border-outline-variant/50 p-4 rounded hover:bg-surface-container transition-colors flex items-start gap-4">
+                        <div class="bg-tertiary-container/20 p-2 rounded text-tertiary-container"><span class="material-symbols-outlined text-[20px]">verified</span></div>
+                        <div>
+                            <h4 class="font-data-mono text-data-mono text-on-surface font-bold">100% Accuracy</h4>
+                            <p class="font-body-md text-[13px] text-on-surface-variant mt-1">Zero-defect policy.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="glass-panel rounded-xl overflow-hidden mt-stack-md" style="min-height: auto; padding-top: 0;">
+            <div class="p-stack-md border-b border-outline-variant/30 flex justify-between items-center bg-surface-container-lowest/50">
+                <h3 class="font-headline-md text-headline-md text-on-surface flex items-center gap-2">
+                    <span class="material-symbols-outlined text-outline">table_chart</span>
+                    Decision Matrix Preview
+                </h3>
+            </div>
+            <div class="w-full overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="border-b border-outline-variant/30 bg-surface-container-high/30">
+                            <th class="p-4 font-label-caps text-label-caps text-outline uppercase tracking-wider">Action Protocol</th>
+                            <th class="p-4 font-label-caps text-label-caps text-outline uppercase tracking-wider">Risk Level</th>
+                            <th class="p-4 font-label-caps text-label-caps text-outline uppercase tracking-wider">Est. Impact</th>
+                            <th class="p-4 font-label-caps text-label-caps text-outline uppercase tracking-wider">Status</th>
+                        </tr>
+                    </thead>
+                    <tbody class="font-data-mono text-data-mono text-on-surface">
+                        <tr class="border-b border-outline-variant/10 hover:bg-surface-container/40 transition-colors">
+                            <td class="p-4 flex items-center gap-3">
+                                <span class="w-2 h-2 rounded-full bg-error"></span>
+                                Halt Line B for recalibration
+                            </td>
+                            <td class="p-4 text-error">High</td>
+                            <td class="p-4 text-secondary">+15% Efficiency</td>
+                            <td class="p-4"><span class="px-2 py-1 bg-surface-container border border-outline-variant rounded text-[12px] text-on-surface-variant">Pending Auth</span></td>
+                        </tr>
+                        <tr class="border-b border-outline-variant/10 hover:bg-surface-container/40 transition-colors">
+                            <td class="p-4 flex items-center gap-3">
+                                <span class="w-2 h-2 rounded-full bg-primary-container"></span>
+                                Reroute raw materials to Line A
+                            </td>
+                            <td class="p-4 text-primary-container">Medium</td>
+                            <td class="p-4 text-on-surface-variant">Neutral</td>
+                            <td class="p-4"><span class="px-2 py-1 bg-secondary/10 border border-secondary/30 rounded text-[12px] text-secondary">Active</span></td>
+                        </tr>
+                        <tr class="hover:bg-surface-container/40 transition-colors">
+                            <td class="p-4 flex items-center gap-3">
+                                <span class="material-symbols-outlined text-secondary text-[20px] mr-1">check_circle</span>
+                                Deploy AI Vision Update 2.4
+                            </td>
+                            <td class="p-4 text-secondary">Low</td>
+                            <td class="p-4 text-secondary">-5% Waste</td>
+                            <td class="p-4"><span class="px-2 py-1 bg-surface-container border border-outline-variant rounded text-[12px] text-outline">Scheduled</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
